@@ -11,9 +11,9 @@ def get_quine ():
         "if __name__ == __main__:",
         "    # this comment is inside main",
         "    lst = get_quine()",
-        "    quote = str(chr(34))",
-        "    comma = str(chr(44))",
-        "    spaces = str(chr(32)) * 8",
+        "    quote = chr(34)",
+        "    comma = chr(44)",
+        "    spaces = chr(32) * 8",
         "    for x in range(len(lst)):",
         "        if x == 4:",
         "            for y in range(len(lst)):",
@@ -27,9 +27,9 @@ def get_quine ():
 if __name__ == "__main__":
     # this comment is inside main
     lst = get_quine()
-    quote = str(chr(34))
-    comma = str(chr(44))
-    spaces = str(chr(32)) * 8
+    quote = chr(34)
+    comma = chr(44)
+    spaces = chr(32) * 8
     for x in range(len(lst)):
         if x == 4:
             for y in range(len(lst)):
